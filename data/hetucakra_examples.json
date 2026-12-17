@@ -1,0 +1,95 @@
+{
+  "subject": "sound",
+  "source": "Theses and reasons as tabulated in secondary sources (see docs/CITATIONS.md row 17). Which item has which property is a modelling choice.",
+  "others": [
+    "space",
+    "atom",
+    "action",
+    "pot",
+    "lightning"
+  ],
+  "properties": {
+    "permanent": [
+      "space",
+      "atom"
+    ],
+    "impermanent": [
+      "action",
+      "pot",
+      "lightning"
+    ],
+    "knowable": [
+      "space",
+      "atom",
+      "action",
+      "pot",
+      "lightning"
+    ],
+    "produced": [
+      "action",
+      "pot",
+      "lightning"
+    ],
+    "effortful": [
+      "action",
+      "pot"
+    ],
+    "not_effortful": [
+      "space",
+      "atom",
+      "lightning"
+    ],
+    "audible": [],
+    "incorporeal": [
+      "space",
+      "action"
+    ]
+  },
+  "examples": [
+    {
+      "cell": 1,
+      "thesis": "permanent",
+      "reason": "knowable"
+    },
+    {
+      "cell": 2,
+      "thesis": "impermanent",
+      "reason": "produced"
+    },
+    {
+      "cell": 3,
+      "thesis": "effortful",
+      "reason": "impermanent"
+    },
+    {
+      "cell": 4,
+      "thesis": "permanent",
+      "reason": "produced"
+    },
+    {
+      "cell": 5,
+      "thesis": "permanent",
+      "reason": "audible"
+    },
+    {
+      "cell": 6,
+      "thesis": "permanent",
+      "reason": "effortful"
+    },
+    {
+      "cell": 7,
+      "thesis": "not_effortful",
+      "reason": "impermanent"
+    },
+    {
+      "cell": 8,
+      "thesis": "impermanent",
+      "reason": "effortful"
+    },
+    {
+      "cell": 9,
+      "thesis": "permanent",
+      "reason": "incorporeal"
+    }
+  ]
+}

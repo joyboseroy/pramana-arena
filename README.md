@@ -14,7 +14,20 @@ python3 -m unittest discover -s tests -t .
 
 ## Lean checks
 
-`lean/` holds Lean 4 proofs about the wheel of reasons, the catuskoti and emptiness, and copies of the Dignaga and Dharmakirti engines that are compared with the Python on every input. See [lean/README.md](lean/README.md).
+`lean/` holds Lean 4 proofs about the wheel of reasons, the four alternatives of MMK 1.1, apoha, the catuskoti and emptiness, and copies of the Dignaga and Dharmakirti engines that are compared with the Python on every input. See [lean/README.md](lean/README.md).
+
+## Beyond the engines: Madhyamaka and apoha
+
+```
+python3 -m pramana.prasanga      # which premises each refutation in MMK 1.1 needs
+python3 -m pramana.apoha         # a word learnt from two cows picks out a third
+```
+
+**Prasanga** (`pramana/prasanga.py`). The other engines ask whether a reason establishes a thesis. This one establishes nothing. It takes a claim that a thing arises from itself, from another, from both or without a cause, and lists the minimal sets of premises that make it untenable. The premises follow Candrakirti's discussion of MMK 1.1 (Prasannapada ch. 1, translated by Anne MacDonald, 2015), where Buddhapalita is quoted and defended against Bhaviveka. Each alternative falls by more than one route; one route against arising from itself follows the Akutobhaya as reported by Siderits and Katsura (2013). A Sankhya-like opponent can deny that the premises about re-arising apply to manifestation, which Candrakirti disputes. A causal-capacity view must deny both that mere otherness suffices and Nagarjuna's claim that no own being is found in the conditions; the second is not something the opponent had conceded. That is where the philosophical argument has to happen, and the code does not settle it.
+
+**Apoha** (`pramana/apoha.py`). A word is modelled as exclusion applied twice, with no universal. Learnt from two cows it extends to a third. If every distinct thing is told apart from every other, it returns only the examples, so all the work is done by the "told apart" relation. This is a reconstruction for experiment, not Dignaga's own formulation.
+
+**Nine examples** (`data/hetucakra_examples.json`). The traditional theses and reasons about sound, with which item has which property, run through the Dignaga engine by the tests.
 
 ## Design
 

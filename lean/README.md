@@ -9,6 +9,8 @@ Lean 4 (version in `lean-toolchain`), no Mathlib.
 |---|---|
 | `Pramana/Wheel.lean` | The nine cells with the traditional examples about sound; the three conditions are not deductive validity |
 | `Pramana/Engines.lean` | Lean copies of the Dignaga and Dharmakirti engines, with two theorems about them |
+| `Pramana/Prasanga.lean` | Each of the four refutations as an explicit conditional; concluding "no arising" needs the further premise that the four are exhaustive |
+| `Pramana/Apoha.lean` | Properties of double exclusion for any symmetric relation |
 | `Pramana/Catuskoti.lean` | The four corners in ordinary, four-valued and five-valued settings |
 | `Pramana/Emptiness.lean` | "Emptiness is empty" depends entirely on the premises |
 

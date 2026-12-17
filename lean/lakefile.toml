@@ -1,0 +1,9 @@
+name = "pramana"
+defaultTargets = ["Pramana", "emit"]
+
+[[lean_lib]]
+name = "Pramana"
+
+[[lean_exe]]
+name = "emit"
+root = "Emit"

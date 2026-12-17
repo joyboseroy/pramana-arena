@@ -12,6 +12,10 @@ python3 -m pramana.inventory     # pramana sets and debate rules compared
 python3 -m unittest discover -s tests -t .
 ```
 
+## Lean checks
+
+`lean/` holds Lean 4 proofs about the wheel of reasons, the catuskoti and emptiness, and copies of the Dignaga and Dharmakirti engines that are compared with the Python on every input. See [lean/README.md](lean/README.md).
+
 ## Design
 
 Each inference is a `Case` (pramana/model.py) holding only structural facts: is the reason in the subject, how often it occurs in similar and dissimilar instances, what kind of reason it is, whether it is tied to the probandum by identity or causation, whether the thesis is contradicted, whether a hidden conditioning factor (upadhi) exists, whether a necessary connection holds (the Jain criterion). Cases carry no school's verdict.
